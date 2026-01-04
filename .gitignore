@@ -1,0 +1,44 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ======================
+# Virtual environments
+# ======================
+rag_project_env/
+venv/
+
+# ======================
+# Secrets
+# ======================
+.env
+
+# ======================
+# Data (ne pas versionner)
+# ======================
+data/docs/
+*.pdf
+
+# ======================
+# Vector stores / cache
+# ======================
+index/
+faiss_index/
+*.pkl
+*.bin
+
+# ======================
+# Streamlit
+# ======================
+.streamlit/
+
+# ======================
+# OS / Editor
+# ======================
+.DS_Store
+Thumbs.db
+.vscode/
